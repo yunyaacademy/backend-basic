@@ -1,0 +1,84 @@
+{
+    "id": "resp_cab79ae7-82d9-9971-9450-d2d28872456f",
+    "created_at": 1796968435,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "qwen4-max",
+    "object": "response",
+    "output": [
+        {
+            "id": "rs_62e22a8f-75c5-4489-8263-b267dc162c14",
+            "summary": [],
+            "type": "reasoning",
+            "content": [
+                {
+                    "text": "The user asks \"What day of the week is today?\" The system says current actual time: Friday, December 11, 2026. So answer: Friday (星期五), 2026年12月11日.\n\nLet me verify: December 11, 2026 — is it Friday? Jan 1, 2026 is Thursday. Let's compute: 2026-12-11. Known: 2026-01-01 Thursday. Day of year for Dec 11: Jan 31, Feb 28 (2026 not leap), Mar 31, Apr 30, May 31, Jun 30, Jul 31, Aug 31, Sep 30, Oct 31, Nov 30 = 31+28=59, +31=90, +30=120, +31=151, +30=181, +31=212, +31=243, +30=273, +31=304, +30=334. Dec 11 → 345. Day 1 = Thursday. (345-1) mod 7 = 344 mod 7 = 344 - 343 = 1 → Thursday + 1 = Friday. Yes, Friday.",
+                    "type": "reasoning_text"
+                }
+            ],
+            "encrypted_content": null,
+            "status": "completed"
+        },
+        {
+            "id": "msg_8d846c12-9d48-4019-8dd5-e41f647681ab",
+            "content": [
+                {
+                    "annotations": [],
+                    "text": "今天是**星期五**，2026年12月11日。",
+                    "type": "output_text",
+                    "logprobs": []
+                }
+            ],
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+        }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 1.0,
+    "background": false,
+    "conversation": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": null,
+    "reasoning": null,
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+        "format": {
+            "type": "text"
+        },
+        "verbosity": null
+    },
+    "top_logprobs": 0,
+    "truncation": null,
+    "usage": {
+        "input_tokens": 62,
+        "input_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+        },
+        "output_tokens": 345,
+        "output_tokens_details": {
+            "reasoning_tokens": 326
+        },
+        "total_tokens": 407
+    },
+    "user": null,
+    "completed_at": 1796968439,
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "store": true,
+    "moderation": null,
+    "billing": null,
+    "tool_usage": {}
+}
